@@ -373,7 +373,7 @@ A tabela também diz quem esteve responsável por cada feature até o momento po
 | 112 | Edição/Exclusão de Templates | `edit_delete_templates.feature` | 5 | Gabriela |
 | 103 | Criação de Formulário | `create_form.feature` | 5 | Lucas |
 | 110 | Visualização de Formulários Criados | `visualize_forms.feature` | 2 | Gabriela |
-| 113 | Formulários Específicos | `students_teachers_forms.feature` | 5 | Gabriela |
+| 113 | Formulários Específicos | `students_teachers_forms.feature` | 8 | Gabriela |
 | 99 | Submissão de Formulário | `submit_form.feature` | 5 | Marcos |
 | 109 | Forms Não Respondidos | `view_unanswered_forms_teacher.feature` | 2 | Vanterson |
 | 98 | Importação de Dados SIGAA | `import_data.feature` | 8 | Marcos |
