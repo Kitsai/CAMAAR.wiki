@@ -370,7 +370,7 @@ A tabela também diz quem esteve responsável por cada feature até o momento po
 | 107 | Reset de Senha via Email | `reset_password_via_email.feature` | 5 | Vanterson |
 | 102 | Criação de Template | `create_template.feature` | 5 | Lucas |
 | 111 | Visualização de Templates | `visualize_templates.feature` | 2 | Gabriela |
-| 112 | Edição/Exclusão de Templates | `edit_delete_templates.feature` | 5 | Gabriela |
+| 112 | Edição/Exclusão de Templates | `edit_delete_templates.feature` | 8 | Gabriela |
 | 103 | Criação de Formulário | `create_form.feature` | 5 | Lucas |
 | 110 | Visualização de Formulários Criados | `visualize_forms.feature` | 2 | Gabriela |
 | 113 | Formulários Específicos | `students_teachers_forms.feature` | 8 | Gabriela |
