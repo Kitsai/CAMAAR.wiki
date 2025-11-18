@@ -360,17 +360,18 @@ O grupo utiliza a seguinte política de branches:
 ## Histórias de Usuário e Story Points
 
 As estimativas seguem a **escala Fibonacci** (1, 2, 3, 5, 8, 13), que é logarítmica e adequada para planejamento ágil.
+A tabela também diz quem esteve responsável por cada feature até o momento podendo ser alterado em sprints futuras.
 
 | Issue | História de Usuário | Arquivo BDD | Story Points  | Responsável (Sugerido) |
 |----|---------------------|-------------|--------------|------------------------|
-| 104 | Login de Usuário | `user_login.feature` | 3  | Lucas |
+| 104 | Login de Usuário | `user_login.feature` | 3 | Lucas |
 | 100 | Registro de Usuário | `register_user.feature` | 5 | Marcos |
 | 105 | Configuração de Senha | `user_password_setup.feature` | 3 | Lucas |
 | 107 | Reset de Senha via Email | `reset_password_via_email.feature` | 5 | Vanterson |
-| 102 | Criação de Template | `create_template.feature` | 3 | Lucas |
+| 102 | Criação de Template | `create_template.feature` | 5 | Lucas |
 | 111 | Visualização de Templates | `visualize_templates.feature` | 2 | Gabriela |
 | 112 | Edição/Exclusão de Templates | `edit_delete_templates.feature` | 5 | Gabriela |
-| 103 | Criação de Formulário | `create_form.feature` | 3 | Lucas |
+| 103 | Criação de Formulário | `create_form.feature` | 5 | Lucas |
 | 110 | Visualização de Formulários Criados | `visualize_forms.feature` | 2 | Gabriela |
 | 113 | Formulários Específicos | `students_teachers_forms.feature` | 5 | Gabriela |
 | 99 | Submissão de Formulário | `submit_form.feature` | 5 | Marcos |
