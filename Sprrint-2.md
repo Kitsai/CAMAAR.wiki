@@ -1,0 +1,1 @@
+A sprint 2 teve como foco a implementação base do sistema a ser melhorado na sprint final. Dessa forma foi criado um quadro Kanban do projeto e feita as issues para guiar a implementação. 
