@@ -87,7 +87,7 @@ Funcionalidade implementada mas não está de acordo com o requisito original.
 
 Estas funcionalidades estao sendo desenvolvidas com o objetivo de serem entregues na próxima sprint.
 - Importar dados do sigaa. (Testes unitarios e steps bdd já presentes nessa sprint)
-- Criar forumulário de avaliação
+- Criar forumulário de avaliação (Testes Implementados.)
 - Sistema de gerenciamento por departamento
 - Criação de formulário para docentes ou discentes
 
