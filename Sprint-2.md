@@ -4,6 +4,11 @@ Dessa forma foi criado um quadro Kanban do projeto e feita as issues para guiar 
 ### Papeis no SCRUM
 
 **Scrum Master**: Gabriela de Oliveira Heriques ; **Product Owner**: Lucas Rocha dos Santos
+--- 
+
+O progresso das tarefas pode ser visto em maior detalhes no [quadro kanban da equipe](https://github.com/users/Kitsai/projects/7/views/1): 
+
+
 
 ## Funcionalidades Implementadas
 
@@ -79,6 +84,12 @@ Dessa forma foi criado um quadro Kanban do projeto e feita as issues para guiar 
 Funcionalidade implementada mas não está de acordo com o requisito original.
 
 ## Funcionalidades Em Progresso
+
+Estas funcionalidades estao sendo desenvolvidas com o objetivo de serem entregues na próxima sprint.
+- Importar dados do sigaa. (Testes unitarios e steps bdd já presentes nessa sprint)
+- Criar forumulário de avaliação
+- Sistema de gerenciamento por departamento
+- Criação de formulário para docentes ou discentes
 
 
 ## Arquitetura Técnica Implementada
