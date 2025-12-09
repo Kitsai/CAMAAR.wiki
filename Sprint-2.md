@@ -72,6 +72,15 @@ Dessa forma foi criado um quadro Kanban do projeto e feita as issues para guiar 
 - Controle de acesso: admin só exporta dados de turmas que gerencia
 - Mensagem de negação de acesso para tentativas não autorizadas
 
+## Funcionalidades Prontas mas que precisam de aprovação
+
+### 1. Atualizar base de dados com dados do SIGAA
+
+Funcionalidade implementada mas não está de acordo com o requisito original.
+
+## Funcionalidades Em Progresso
+
+
 ## Arquitetura Técnica Implementada
 
 ### Padrão Copy-on-Write
