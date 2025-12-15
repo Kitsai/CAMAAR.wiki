@@ -7,7 +7,7 @@ Papéis do Scrum foram mantidos nessa sprint menor para manter melhor consistenc
 
 ## Scores Iniciais
 
-Inicialmente haviam vários metodos com score alto como pode ser visto no [arquivo com score abc inicial]().
+Inicialmente haviam vários metodos com score alto como pode ser visto no [arquivo com score abc inicial](https://github.com/Kitsai/CAMAAR/wiki/Score-ABC-inicial).
 
 Os scores atuais de complexidade ainda apresentam apenas 5 com complexidade acima de 20:
 
