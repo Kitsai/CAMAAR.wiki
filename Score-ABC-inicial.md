@@ -1,3 +1,4 @@
+```
   6505.7: flog total
     11.0: flog/method average
 
@@ -1185,3 +1186,4 @@
 
      1.0: ApplicationRecord#none
 
+```
