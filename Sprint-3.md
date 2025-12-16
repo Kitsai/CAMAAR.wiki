@@ -35,4 +35,5 @@ Atualmente a cobertura do código está em "Line Coverage: 96.35% (501 / 520)"
 
 Além disso foi adicionado comentários em grande parte dos métodos e classes para melhor documentar o código utilizando o RDoc.
 
+A respeito dos bdds. Existem bdds não imlementados principalmente sobre features não implementadas. Além disso foram feitas atualizações pequenas em alguns para eliminar ambiguidade de Steps com descrição muito similar mas não deve ser algo que muda a ideia da funcionalidade. 
 
