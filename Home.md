@@ -1,5 +1,3 @@
-# Wiki Sprint 1 - CAMAAR
-
 ## Integrantes
 
 - Lucas Rocha dos Santos - 211055325
