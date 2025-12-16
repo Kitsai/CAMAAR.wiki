@@ -10,7 +10,7 @@ Papéis do Scrum foram mantidos nessa sprint menor para manter melhor consistenc
 Inicialmente haviam vários metodos com score alto como pode ser visto no [arquivo com score abc inicial](https://github.com/Kitsai/CAMAAR/wiki/Score-ABC-inicial).
 
 Os scores atuais de complexidade ainda apresentam apenas 5 com complexidade acima de 20:
-
+```
 6591.0: flog total
      8.2: flog/method average
 
@@ -26,6 +26,7 @@ Os scores atuais de complexidade ainda apresentam apenas 5 com complexidade acim
     19.4: describe(#call)::context(with answers containing special characters)::it#properly escapes special characters spec/services/csv_exporter_service_spec.rb:61-65
     19.2: describe(#log_in)::it#sets the user_id in session spec/helpers/sessions_helper_spec.rb:71-73
 ...
+```
 
 desses 5 parte deles sao códigos gerados pelo rails e a outra parte não é representativa da real complexidade com um score alto provavelmente por causa de dependencias. 
 
